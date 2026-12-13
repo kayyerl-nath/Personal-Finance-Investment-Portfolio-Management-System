@@ -1,0 +1,108 @@
+{
+    "user": {
+        "user_id": "U001",
+        "name": "Budi Santoso",
+        "email": "budi.santoso@email.com",
+        "cash_balance": 50100000.0
+    },
+    "portfolio": {
+        "portfolio_id": "P001",
+        "name": "Portofolio Utama",
+        "security_pin": "000000",
+        "total_value": 13050000.0,
+        "assets": [
+            {
+                "type": "STOCK",
+                "asset_id": "AST001",
+                "name": "Bank Central Asia",
+                "symbol": "BBCA",
+                "unit_price": 9000.0,
+                "quantity": 500.0,
+                "annual_dividend_per_share": 270.0,
+                "volatility_index": 0.25
+            },
+            {
+                "type": "STOCK",
+                "asset_id": "AST002",
+                "name": "Telkom Indonesia",
+                "symbol": "TLKM",
+                "unit_price": 3500.0,
+                "quantity": 1000.0,
+                "annual_dividend_per_share": 180.0,
+                "volatility_index": 0.3
+            },
+            {
+                "type": "BOND",
+                "asset_id": "AST003",
+                "name": "Obligasi Negara FR0091",
+                "symbol": "FR0091",
+                "unit_price": 98000.0,
+                "quantity": 50.0,
+                "coupon_rate": 6.375,
+                "face_value": 100000.0,
+                "maturity_years": 10
+            },
+            {
+                "type": "STOCK",
+                "asset_id": "AST004",
+                "name": "Unilever Indonesia",
+                "symbol": "UNVR",
+                "unit_price": 2500.0,
+                "quantity": 60.0,
+                "annual_dividend_per_share": 120.0,
+                "volatility_index": 0.2
+            }
+        ],
+        "allocations": [
+            {
+                "asset_symbol": "BBCA",
+                "target_percentage": 40.0,
+                "current_value": 4500000.0
+            },
+            {
+                "asset_symbol": "TLKM",
+                "target_percentage": 25.0,
+                "current_value": 3500000.0
+            },
+            {
+                "asset_symbol": "FR0091",
+                "target_percentage": 25.0,
+                "current_value": 4900000.0
+            },
+            {
+                "asset_symbol": "UNVR",
+                "target_percentage": 10.0,
+                "current_value": 150000.0
+            }
+        ]
+    },
+    "transactions": [
+        {
+            "transaction_id": "TRX001",
+            "transaction_type": "BUY",
+            "amount": 4500000.0,
+            "timestamp": "2026-12-01 09:00:00",
+            "user_id": "U001",
+            "portfolio_id": "P001",
+            "asset_symbol": "BBCA"
+        },
+        {
+            "transaction_id": "TRX002",
+            "transaction_type": "BUY",
+            "amount": 3500000.0,
+            "timestamp": "2026-12-02 10:30:00",
+            "user_id": "U001",
+            "portfolio_id": "P001",
+            "asset_symbol": "TLKM"
+        },
+        {
+            "transaction_id": "TRX003",
+            "transaction_type": "SELL",
+            "amount": 100000.0,
+            "timestamp": "2026-12-13 23:46:20",
+            "user_id": "U001",
+            "portfolio_id": "P001",
+            "asset_symbol": "UNVR"
+        }
+    ]
+}
